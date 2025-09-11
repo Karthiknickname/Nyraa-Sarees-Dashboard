@@ -2,7 +2,10 @@ Nyraa Saees Dashboard
 
 A modern, responsive, and user-friendly Admin Dashboard built for Nyraa Saees, designed to efficiently manage products, categories, sub-categories, and variants with real-time updates and an intuitive interface.
 
-<img width="1366" height="768" alt="ScreenShot1" src="https://github.com/user-attachments/assets/bae83bcf-fce7-4e3a-a682-4b0cfa3bef57" />
+                                                                         Full Dashboard
+
+<img width="1366" height="1374" alt="ScreenShot3" src="https://github.com/user-attachments/assets/4e7fdf59-e855-420c-9570-976def1a02c2" />
+
 
   🚀 Features
 
@@ -69,7 +72,12 @@ npm run build
 
 • Developed & maintained by [Karthik S]
 
+                                                        Product Variant Modal
+
 <img width="1366" height="2732" alt="ScreenShot2" src="https://github.com/user-attachments/assets/3f0c2252-cccc-4f44-b191-3453941fd06d" />
-<img width="1366" height="1374" alt="ScreenShot3" src="https://github.com/user-attachments/assets/4e7fdf59-e855-420c-9570-976def1a02c2" />
+
+                                                            Invoice Page
+
+<img width="1366" height="768" alt="ScreenShot1" src="https://github.com/user-attachments/assets/bae83bcf-fce7-4e3a-a682-4b0cfa3bef57" />
 
 
